@@ -3,7 +3,18 @@ from typing import List, Set, Dict
 import heapq
 
 class Stack:
-    pass
+    
+    def __init__(self):
+        self._stack = []
+
+    def push(self, item):
+        self._stack.append(item)
+
+    def pop(self):
+        return self._stack.pop()
+    
+    def is_empty(self):
+        return len(self._stack) == 0
 
 class Queue:
     pass

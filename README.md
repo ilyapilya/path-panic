@@ -1,5 +1,8 @@
 # path-panic
 
+### ChatGPT Link
+https://chatgpt.com/c/68d75be9-be1c-8333-9e61-627a9c87c836
+
 ### Project Structure
 
 path-panic/
